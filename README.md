@@ -37,10 +37,15 @@ delivering software in teams.
 
 ## Dissertation (CN7000)
 
+**Protection and Security of Cloud Computing Using Facial Recognition
+Technique.**
+
 60-credit dissertation: written proposal followed by a dissertation of
-up to 15,000 words, applying research methods to a computing problem,
-with literature review, design, implementation or analysis, and
-critical evaluation.
+up to 15,000 words. The research examined the security, privacy and
+user authentication concerns affecting trust in cloud computing, and
+evaluated facial recognition as an AI-based authentication technique for
+protecting cloud services and data, including its advantages, limits
+and ethical considerations.
 
 ## Industrial Placement (EG7021)
 
