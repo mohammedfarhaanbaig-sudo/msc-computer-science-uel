@@ -1,7 +1,7 @@
 # MSc Computer Science, University of East London
 
 Coursework from my MSc Computer Science with Industrial Placement at the
-University of East London (2019–2021), completed with Pass with Merit.
+University of East London (2019–2021).
 This repository summarises the modules and project work. Full project
 reports are not published here.
 
